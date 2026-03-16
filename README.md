@@ -1,4 +1,4 @@
-# clojure-mcp-light (paren-repair) OpenCode Plugin
+# [WIP] clojure-mcp-light (paren-repair) OpenCode Plugin
 
 Auto-fix  Clojure delimiter errors in OpenCode.
 
